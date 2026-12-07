@@ -1,0 +1,13 @@
+product,chosen,wape_naive,wape_seasonal naive,wape_moving average,wape_exp smoothing,wape_holt-winters,chosen_bias
+P01 steady,moving average,0.069,0.097,0.056,0.058,0.087,-0.007
+P02 growing,exp smoothing,0.064,0.151,0.054,0.053,0.06,-0.019
+P03 declining,moving average,0.201,0.335,0.144,0.152,0.208,0.031
+P04 seasonal,naive,0.091,0.121,0.165,0.133,0.106,-0.009
+P05 seasonal + growth,holt-winters,0.12,0.146,0.15,0.13,0.12,-0.004
+P06 strong seasonal,seasonal naive,0.189,0.167,0.27,0.233,0.184,-0.036
+P07 noisy,moving average,0.621,0.615,0.444,0.461,0.608,0.024
+P08 noisy seasonal,moving average,0.576,0.494,0.396,0.414,0.446,-0.01
+P09 intermittent,seasonal naive,1.739,1.245,1.215,1.309,1.504,-0.136
+P10 slow mover,moving average,1.343,1.174,1.072,1.128,1.328,0.028
+P11 steady high,exp smoothing,0.077,0.082,0.072,0.066,0.07,0.002
+P12 volatile growth,moving average,0.205,0.264,0.132,0.137,0.198,-0.012
